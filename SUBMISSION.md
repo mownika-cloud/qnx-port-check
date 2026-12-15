@@ -35,6 +35,9 @@ How different QNX's microkernel model is from Linux: no `eventfd`, timers delive
 ## What's next
 More rules as QNX documents them, macro-aware matching, and a GitHub Action.
 
+## Category
+Developer Tooling & Host Tools (a host-based tool that analyzes software targeting QNX 8.0, which the official rules list as eligible).
+
 ## Built with
 C, POSIX, QNX SDP 8.0 (qcc), Claude Code
 
